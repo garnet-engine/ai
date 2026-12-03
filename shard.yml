@@ -1,0 +1,13 @@
+name: garnet-ai
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Behavior trees (.bt.json), hierarchical state trees (.statetree.json), and typed blackboards for Garnet
+
+dependencies:
+  garnet-content:
+    github: garnet-engine/content
+    branch: main
+  garnet-math:
+    github: garnet-engine/math
+    branch: main
